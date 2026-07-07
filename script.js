@@ -155,7 +155,7 @@ document.addEventListener('DOMContentLoaded', async () => {
         if (guestParam && guestParam.trim() !== "") {
             guestNameElement.textContent = guestParam;
         } else {
-            guestNameElement.textContent = "Tamu Undangan"; 
+            guestNameElement.textContent = "Invited Guests"; 
         }
 
         // Jalankan saat pertama dimuat dan setiap kali jendela di-resize
@@ -330,15 +330,15 @@ document.addEventListener('DOMContentLoaded', async () => {
 
         if (distance < 0) {
             if (countdownInterval) clearInterval(countdownInterval);
-            if (daysEl) daysEl.innerText = "00";
-            if (hoursEl) hoursEl.innerText = "00";
-            if (minsEl) minsEl.innerText = "00";
-            if (secsEl) secsEl.innerText = "00";
+            if (daysEl) daysEl.innerText = "10";
+            if (hoursEl) hoursEl.innerText = "20";
+            if (minsEl) minsEl.innerText = "20";
+            if (secsEl) secsEl.innerText = "40";
         } else {
-            if (daysEl) daysEl.innerText = days.toString().padStart(2, '0');
-            if (hoursEl) hoursEl.innerText = hours.toString().padStart(2, '0');
-            if (minsEl) minsEl.innerText = minutes.toString().padStart(2, '0');
-            if (secsEl) secsEl.innerText = seconds.toString().padStart(2, '0');
+            if (daysEl) daysEl.innerText = days.toString().padStart(2, '10');
+            if (hoursEl) hoursEl.innerText = hours.toString().padStart(2, '20');
+            if (minsEl) minsEl.innerText = minutes.toString().padStart(2, '20');
+            if (secsEl) secsEl.innerText = seconds.toString().padStart(2, '40');
         }
     }
 
@@ -1450,7 +1450,7 @@ document.addEventListener('DOMContentLoaded', async () => {
                     </div>
                     <p class="gb-message"><span class="msg-text">${previewText}</span>${isLong ? '<button class="read-more-btn" data-expanded="false">Baca Selengkapnya</button>' : ''}</p>
                     <div class="gb-actions">
-                        <button class="reply-btn" data-id="${doc.id}" data-name="${data.name}">Balas</button>
+                        <button class="reply-btn" data-id="${doc.id}" data-name="${data.name}">Reply</button>
                         <button class="like-btn" data-id="${doc.id}" data-likes="${likes}">
                             <i class="bi ${isAlreadyLiked ? 'bi-heart-fill' : 'bi-heart'}"></i> <span class="like-count ${isAlreadyLiked ? 'liked' : ''}">${likes > 0 ? likes : ''}</span>
                         </button>
